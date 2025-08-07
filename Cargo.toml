@@ -1,0 +1,8 @@
+[package]
+name = "minimal-repro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.16"
+bevy_enhanced_input = "0.15"
